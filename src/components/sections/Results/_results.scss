@@ -1,0 +1,21 @@
+@use '@/styles/variables' as *;
+
+.resultsSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem 1rem;
+    min-height: 80dvh;
+
+    .resultsSectionCards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        width: 100%;
+        max-width: 1200px;
+        flex-wrap: wrap;
+    }
+}

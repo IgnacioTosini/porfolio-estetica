@@ -1,0 +1,17 @@
+@use '@/styles/variables' as *;
+
+.ratingStars {
+    display: flex;
+    align-items: center;
+    user-select: none;
+    gap: 0.5rem;
+    font-size: $font-size-large;
+
+    span {
+        color: $color-text-secondary;
+
+        &.filled {
+            color: $color-button;
+        }
+    }
+}

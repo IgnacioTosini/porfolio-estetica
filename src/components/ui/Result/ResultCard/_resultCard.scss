@@ -1,0 +1,67 @@
+@use '@/styles/variables' as *;
+
+.resultCard {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    max-width: 480px;
+    min-height: 300px;
+    border-radius: $radius-xl;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    box-shadow: $shadow-card;
+    transition: all .5s ease-in-out;
+    cursor: pointer;
+
+    &:hover {
+        transform: scale(1.02);
+        background-position: center 45%;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.06) 35%, rgba(0, 0, 0, 0.65) 100%);
+            opacity: 1;
+            transition: all .5s ease;
+        }
+    }
+
+    &:hover .resultCardContent .resultCardTitle {
+        opacity: 1;
+    }
+
+    .resultCardContent {
+        position: relative;
+        z-index: 2;
+        height: 100%;
+        min-height: inherit;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        gap: 6px;
+        padding: 1rem;
+
+        .resultCardTitle {
+            opacity: 0;
+            margin: 0;
+            color: #fff;
+            font-family: $font-family-primary;
+            font-size: $font-size-small;
+            font-weight: $font-weight-medium;
+            text-shadow: 0 3px 9px rgba(0, 0, 0, 0.4);
+        }
+    }
+
+    @media (max-width: 768px) {
+        min-height: 240px;
+
+        .resultCardContent {
+            padding: 1rem;
+        }
+    }
+}

@@ -1,0 +1,105 @@
+@use '@/styles/variables' as *;
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: $color-background-secondary;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+
+    .footerContent {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        width: 100%;
+        max-width: 1200px;
+        border-bottom: 1px solid $color-border;
+        padding-bottom: 1rem;
+
+        @media (max-width: 768px) {
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .footerContentInfo {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.5rem;
+            font-family: $font-family-primary;
+            font-size: $font-size-small;
+
+            @media (max-width: 768px) {
+                align-items: center;
+            }
+
+            h1 {
+                margin: 0;
+                font-size: $font-size-large;
+                font-weight: $font-weight-regular;
+                font-family: $font-family-secondary;
+                line-height: 28px;
+            }
+
+            p {
+                margin: 0;
+                font-size: clamp($font-size-xsmall, 2vw, $font-size-normal);
+                font-weight: $font-weight-regular;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+
+                svg {
+                    font-size: $font-size-small;
+                    color: $color-accent;
+                }
+
+                @media (max-width: 768px) {
+                    justify-content: center;
+                }
+            }
+        }
+
+        .footerContentInfoLinks {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: $font-family-primary;
+            font-size: $font-size-small;
+
+            a {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                color: #fff;
+                text-decoration: none;
+                font-size: $font-size-normal;
+                font-weight: $font-weight-regular;
+                transition: all .3s ease;
+
+                &:hover {
+                    color: $color-accent;
+                }
+
+                svg {
+                    font-size: $font-size-large;
+                    color: $color-accent;
+                }
+            }
+        }
+    }
+
+    .footerContentFooter {
+        margin-top: 1rem;
+
+        p {
+            font-family: $font-family-primary;
+            font-size: $font-size-xsmall;
+            color: $color-text-secondary;
+        }
+    }
+}

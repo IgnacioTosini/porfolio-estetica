@@ -1,0 +1,26 @@
+@use '@/styles/variables' as *;
+
+.whatsappButton {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.75rem;
+    background-color: darken($color-button, 10%);
+    color: $color-button-secondary;
+    font-family: $font-family-primary;
+    font-size: clamp($font-size-small, 2vw, $font-size-normal);
+    font-weight: $font-weight-medium;
+    border-radius: $radius-2xl;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    border: none;
+
+    &:hover {
+        background-color: $color-button;
+    }
+
+    .icon {
+        font-size: 1.5rem;
+    }
+}

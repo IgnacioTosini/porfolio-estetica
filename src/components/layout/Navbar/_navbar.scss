@@ -1,0 +1,51 @@
+@use '@/styles/variables' as *;
+
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: $color-primary;
+    border-bottom: 1px solid $color-border;
+    z-index: 1000;
+
+    .navbarBrand {
+        font-family: $font-family-secondary;
+        font-size: $font-size-large;
+        font-weight: $font-weight-regular;
+        color: $color-text-primary;
+        line-height: 28px;
+        text-decoration: none;
+    }
+
+    .navbarLinks {
+        display: flex;
+        gap: 1.5rem;
+
+        .navbarLink {
+            font-family: $font-family-primary;
+            font-size: $font-size-normal;
+            font-weight: $font-weight-thin;
+            color: $color-text-secondary;
+            text-decoration: none;
+            transition: color 0.3s;
+            line-height: 20px;
+
+            &:hover {
+                color: $color-accent;
+            }
+        }
+    }
+
+    .hamburgerButton {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 0;
+        background: transparent;
+        color: $color-text-secondary;
+        cursor: pointer;
+    }
+}

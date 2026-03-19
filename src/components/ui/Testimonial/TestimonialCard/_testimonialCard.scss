@@ -1,0 +1,31 @@
+@use '@/styles/variables' as *;
+
+.testimonialCard {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 1rem;
+    border: 1px solid $color-border;
+    border-radius: 0.5rem;
+    width: 100%;
+    max-width: 400px;
+
+    .testimonialCardText {
+        margin: 0;
+        font-family: $font-family-primary;
+        font-size: $font-size-small;
+        font-weight: $font-weight-thin;
+        color: $color-text-secondary;
+        line-height: 23px;
+    }
+
+    .testimonialCardAuthor {
+        margin: 0;
+        font-family: $font-family-primary;
+        font-size: $font-size-small;
+        font-weight: $font-weight-medium;
+        color: $color-text-primary;
+        line-height: 23px;
+    }
+}
